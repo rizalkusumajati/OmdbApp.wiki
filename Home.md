@@ -27,6 +27,6 @@ In this project also cover unit test for both movies view model and detail movie
 ![unit test movie list](https://i.im.ge/2021/08/01/L04uh.png)![unit test detail movie](https://i.im.ge/2021/08/01/L5MQD.png)
 
 ### Instrumented Test
-In this project also cover unit test for both movie list fragment and detail movie fragment
+In this project also cover instrumented test for both movie list fragment and detail movie fragment
 
 ![instrument movie list](https://i.im.ge/2021/08/01/L5QI4.png)![instrument detail movie](https://i.im.ge/2021/08/01/L5TxC.png)
