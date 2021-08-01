@@ -13,6 +13,7 @@ Here are the details of the tech used :
 6. Glide
 7. Unit test
 8. Instrumented test
+9. MockWebServer
 
 
 ### Project Structure
@@ -29,4 +30,3 @@ In this project also cover unit test for both movies view model and detail movie
 In this project also cover unit test for both movie list fragment and detail movie fragment
 
 ![instrument movie list](https://i.im.ge/2021/08/01/L5QI4.png)![instrument detail movie](https://i.im.ge/2021/08/01/L5TxC.png)
-
