@@ -15,3 +15,7 @@ Here are the details of the tech used :
 8. Instrumented test
 
 
+### Project Structure
+For Clean Architecture, this project is divided into 3 layers : data, domain and presentation
+
+![layer structure](https://i.im.ge/2021/08/01/L0VMz.png)
