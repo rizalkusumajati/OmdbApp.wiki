@@ -5,7 +5,7 @@ Welcome to the OmdbApp wiki!
 This application consists of 2 screens, Movie List (with infinit scroll function) and Movie Details
 <br>This application uses MVVM as the architecture pattern.
 Here are the details of the tech used :
-1. Kotlin
+1. Kotlin (Flow & Coroutines also)
 2. MVVM
 3. Jetpack Navigation
 4. Hilt (Dependency Injection)
